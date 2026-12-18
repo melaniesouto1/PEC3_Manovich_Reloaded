@@ -25,7 +25,7 @@ En este ensayo seleccioné dos casos que permiten observar la hibridación desde
 
 ## CASO 1: AVATAR – Flight of Passage, Del cine a la experiencia inmersiva
 
-https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/943c4e1b7da9085e2a9e9fc49dd787a44b0d0213/Flight-of-passage.jpg
+![image alt](https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/943c4e1b7da9085e2a9e9fc49dd787a44b0d0213/Flight-of-passage.jpg)
 
 Uno de los simuladores que revolucionó la industria del entretenimiento en Orlando, ubicado en uno de los parques temáticos de Disney, Animal Kingdom, resulta ser un caso de estudio relevante para analizar a partir del enfoque desarrollado por Lev Manovich respecto de la hibridación de medios. Se inauguró en mayo de 2017 y está inspirado en la película dirigida por James Cameron, Avatar. 
 
@@ -52,7 +52,9 @@ El software permite coordinar las imágenes, los movimientos, el sonido y los ef
 
 ## CASO 2: LiDAR – Del espacio físico al digital
 
-https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/39daf543e2ef8a71b02edf7c1699245eff826b73/robot.jpg
+![image alt](https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/39daf543e2ef8a71b02edf7c1699245eff826b73/robot.jpg)
+
+
 
 Constantemente aparecen tecnologías y objetos que nos facilitan tareas o resuelven acciones de nuestra cotidianeidad. Para este segundo caso, resulta interesante observar cómo la hibridación que plantea Manovich no tiene límites; un claro ejemplo de ello es el software detrás de la evolución de un simple objeto doméstico como una aspiradora. 
 
