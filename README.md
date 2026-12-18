@@ -25,6 +25,7 @@ En este ensayo seleccioné dos casos que permiten observar la hibridación desde
 
 ## CASO 1: AVATAR – Flight of Passage, Del cine a la experiencia inmersiva
 
+https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/943c4e1b7da9085e2a9e9fc49dd787a44b0d0213/Flight-of-passage.jpg
 
 Uno de los simuladores que revolucionó la industria del entretenimiento en Orlando, ubicado en uno de los parques temáticos de Disney, Animal Kingdom, resulta ser un caso de estudio relevante para analizar a partir del enfoque desarrollado por Lev Manovich respecto de la hibridación de medios. Se inauguró en mayo de 2017 y está inspirado en la película dirigida por James Cameron, Avatar. 
 
@@ -51,6 +52,7 @@ El software permite coordinar las imágenes, los movimientos, el sonido y los ef
 
 ## CASO 2: LiDAR – Del espacio físico al digital
 
+https://github.com/melaniesouto1/PEC3_Manovich_Reloaded/blob/39daf543e2ef8a71b02edf7c1699245eff826b73/robot.jpg
 
 Constantemente aparecen tecnologías y objetos que nos facilitan tareas o resuelven acciones de nuestra cotidianeidad. Para este segundo caso, resulta interesante observar cómo la hibridación que plantea Manovich no tiene límites; un claro ejemplo de ello es el software detrás de la evolución de un simple objeto doméstico como una aspiradora. 
 
@@ -93,6 +95,8 @@ Se utilizaron ChatGPT y Gemini como herramientas de apoyo durante el desarrollo 
 
 * Cameron, J. (Director). (2009). **Avatar** [Película]. Twentieth Century Fox; Lightstorm Entertainment.
 
+* Frávega. (s. f.). Roborock Qrevo 2 Pro robot aspirador y mopa [Fotografía]. https://www.fravega.com/p/roborock-qrevo-2-pro-robot-aspirador-y-mopa-22967616/
+
 * Google. (2026). **Gemini** [Modelo de lenguaje grande]. https://gemini.google.com/
 
 * IBM. (s. f.). **¿Qué es LiDAR?** IBM Think. https://www.ibm.com/es-es/think/topics/lidar
@@ -102,6 +106,8 @@ Se utilizaron ChatGPT y Gemini como herramientas de apoyo durante el desarrollo 
 * OpenAI. (2026). **ChatGPT** [Modelo de lenguaje grande]. https://chatgpt.com/
 
 * Roborock. (s. f.). **Robots aspiradores y fregonas.** Roborock España. https://es.roborock.com/
+
+* Walt Disney World Resort. (s. f.). Avatar Flight of Passage [Fotografía]. https://disneyworld.disney.go.com/es-co/attractions/animal-kingdom/avatar-flight-of-passage/
 
 * Walt Disney World Resort. (s. f.). Avatar Flight of Passage: **Vuela en un banshee en Pandora**. https://disneyworld.disney.go.com/es-ar/attractions/animal-kingdom/avatar-flight-of-passage/
 
