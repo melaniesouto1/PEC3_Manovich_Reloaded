@@ -4,8 +4,11 @@
 
 
 Autor: Melanie Eliana Souto
+
 Universidad: UOC (Universitat Oberta Catalunya)
+
 Asignatura: Cultura Digital
+
 Fecha: 18/12/2026
 
 
